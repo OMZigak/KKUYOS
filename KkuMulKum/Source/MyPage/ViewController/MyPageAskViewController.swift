@@ -13,7 +13,6 @@ class MyPageAskViewController: UIViewController, WKUIDelegate {
     private let viewModel : MyPageViewModel
     private var webView: WKWebView!
 
-    
     init(viewModel: MyPageViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)
@@ -29,7 +28,6 @@ class MyPageAskViewController: UIViewController, WKUIDelegate {
         webView.uiDelegate = self
         view = webView
     }
-    
     
     override func viewDidLoad() {
         super.viewDidLoad()
