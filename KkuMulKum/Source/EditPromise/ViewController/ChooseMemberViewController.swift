@@ -19,6 +19,11 @@ class ChooseMemberViewController: BaseViewController {
         view = rootView
     }
     
+    override func viewWillAppear(_ animated: Bool) {
+        setupNavigationBarBackButton()
+        setupNavigationBarTitle(with: "약속 수정하기")
+    }
+    
     
     // MARK: - Setup
     
@@ -33,6 +38,8 @@ class ChooseMemberViewController: BaseViewController {
 private extension ChooseMemberViewController {
     @objc
     func confirmButtonDidTap() {
-        // TODO: 약속 내용 입력 뷰 연결
+        let viewController = EnterContentViewController()
+        
+        navigationController?.pushViewController(viewController, animated: true)
     }
 }
