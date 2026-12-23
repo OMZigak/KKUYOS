@@ -12,7 +12,7 @@
 
 |김진웅</br>[@JinUng41](https://github.com/JinUng41)|이지훈</br>[@hooni0918](https://github.com/hooni0918)|이유진</br>[@youz2me](https://github.com/youz2me)|김수연</br>[@mmaybei](https://github.com/mmaybei)|
 |:---:|:---:|:---:|:---:|
-|<img src = ".github/images/team/jinung.png" width ="250">|<img src = ".github/images/team/jihoon.png" width ="250">|<img src = ".github/images/team/youjin.png" width ="250">|<img src = ".github/images/team/suyeon.png" width ="250">|
+|<img src = ".github/images/team/jinung.png" width ="160">|<img src = ".github/images/team/jihoon.png" width ="160">|<img src = ".github/images/team/youjin.png" width ="160">|<img src = ".github/images/team/suyeon.png" width ="160">|
 |`약속 추가 플로우`, `모임 상세`|`푸시 알림`, `온보딩`, `마이페이지`|`모임 추가 플로우`, `약속 상세`|`홈`, `내 모임`, `준비 정보 입력`|
 </br>
 
